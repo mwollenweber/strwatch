@@ -22,7 +22,7 @@ python-dateutil==2.9.0.post0
 redis==5.2.1
 requests==2.32.3
 six==1.17.0
-soupsieve==2.6
+soupsieve==4.0
 sqlparse==0.5.3
 typing_extensions==4.12.2
 tzdata==2025.1
