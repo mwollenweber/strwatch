@@ -13,7 +13,7 @@ click-repl==0.3.0
 distlib==0.3.9
 Django==4.2.19
 filelock==3.17.0
-idna==3.10
+idna==3.15
 kombu==5.4.2
 platformdirs==4.3.6
 prompt_toolkit==3.0.50
