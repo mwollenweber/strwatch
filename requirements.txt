@@ -12,7 +12,7 @@ click-plugins==1.1.1
 click-repl==0.3.0
 distlib==0.3.9
 Django==4.2.19
-filelock==3.17.0
+filelock==4.3.0
 idna==3.10
 kombu==5.4.2
 platformdirs==4.3.6
